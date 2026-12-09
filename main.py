@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = "fix(checkout): stop 500s from Friday's 4:58 deploy"
+ENTRY = "fix(auth): stop Friday's 4:58 deploy logging everyone out"
 
 
 def main() -> None:
